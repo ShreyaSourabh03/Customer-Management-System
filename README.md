@@ -1,6 +1,3 @@
-# Customer-Management-System
-Built a Python+MySQL customer management system with role-based workflows for Admin/Monitor users.
-
 # 🗂️ Customer Management System (CMS) — Python + MySQL
 
 A console-based Customer/Prospect Management System that demonstrates end-to-end CRUD on prospects, role-based user flows (Admin vs Monitor), and direct SQL integration in Python using PyMySQL. Built to showcase database design, input-driven operations, and separation of concerns for a placement-ready portfolio.
